@@ -41,7 +41,6 @@
 | Tool Type | Tool Name | Description | PMID/Link | 
 |---|---|---|---|
 | Database | Antibody Registry | The Antibody Registry gives researchers a way to universally identify antibodies used in their research. | https://antibodyregistry.org/ | 
-| Database | ichorbio Biosimilar Reference Database | Sequences and key biophysical data for 478 biosimilar and reference antibodies, CC BY 4.0 except for third-party data reproduced from the literature, archived on Zenodo (10.5281/zenodo.23350140). | https://github.com/ichorbio/biosimilar-reference-database |
 | Database | PDB | Database of protein structures | <a href="https://pubmed.ncbi.nlm.nih.gov/10592235/" target="_blank">10592235</a> |
 | Database | OAS | Compendium of Ig sequences gathered from large NGS studies | <a href="https://pubmed.ncbi.nlm.nih.gov/30217829/" target="_blank">30217829</a> |
 | Database | SAbDab | Antibody structures in PDB | <a href="https://pubmed.ncbi.nlm.nih.gov/24214988/" target="_blank">24214988</a> |
