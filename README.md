@@ -75,7 +75,7 @@
 | Name | Description | Link |
 |---|---|---|
 | Benchmarking of antibody modeling methods | It contains the raw, intermediate and output data involved in the comparison of three tools of protein structure modelling from plain amino acid sequence. | <a href="https://github.com/stcmz/antibody-modelling-benchmark" target="_blank">GitHub</a> |
-| ichorbio Developability Benchmark | Free web tool that places an antibody candidate against the 137 clinical-stage antibodies measured by Jain et al. (PNAS 2017) across 12 biophysical developability assays, with clinical status refreshed to 2026 so a candidate can be compared against the 59 that reached approval. No login required. | <a href="https://ichor.bio/tools/developability-benchmark" target="_blank">Link</a> |
+| ichorbio Developability Benchmark | Free web tool that places an antibody candidate against the 137 clinical-stage antibodies measured by Jain et al. (PNAS 2017). It compares on four biophysical assays (Fab Tm, HIC retention time, AC-SINS and PSR), with clinical status refreshed to 2026 so a candidate can be compared against the 59 that reached approval. No login required. | <a href="https://ichor.bio/tools/developability-benchmark" target="_blank">Link</a> |
 
 ### Companies
 
